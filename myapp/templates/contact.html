@@ -1,0 +1,31 @@
+{%extends 'base.html'%}
+{%block title}Contact{%endblock%}
+{%block content}
+<h3 class="text-success">Contact us</h3>
+<p>You can reach us on</p>
+<form method="post" class="card p-4 shadow">
+    <!--cross request, atackers send malicoues data or a lot of data-->
+    {$csrf_token%}
+    <div class="mb-3">
+        <label class="form-label">Full Name</label>
+        <input type="text" name="name" class="form-control" placeholder="Enter your Name">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Email address</label>
+        <input type="text" name="email" class="form-control" placeholder="Enter your email">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">  Message</label>
+        <textarea name="message" class="form-control" rows="5" placeholder="Enter your message" required></textarea>
+    </div>
+    <button class="btn btn-primary">Submit</button>
+
+</form>
+
+<p>Hello, {{name}}</p>
+</div>
+</div>
+</div>
+
+
+{%endblock%}
